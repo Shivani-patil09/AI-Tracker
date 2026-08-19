@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Android / Gradle
+.gradle/
+android/.gradle/
+android/app/build/
+*.apk
+*.aab
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Google OAuth credentials and tokens
+Calendar/credentials.json
+Calendar/token.json
