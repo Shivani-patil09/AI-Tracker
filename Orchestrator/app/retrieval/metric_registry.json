@@ -1,0 +1,175 @@
+{
+    "metrics": [
+        {
+            "metric_id": "screen_time",
+            "name": "screen time",
+            "description": "Total duration of time spent actively using a device screen during a given day",
+            "schema": {
+                "duration_minutes": {
+                    "type": "number",
+                    "description": "Total screen time duration measured in minutes",
+                    "required": true
+                },
+                "date": {
+                    "type": "datetime",
+                    "description": "The specific calendar day for which the screen time is recorded",
+                    "required": true
+                }
+            }
+        },
+        {
+            "metric_id": "step_count",
+            "name": "step_count",
+            "description": "The total number of steps taken by an individual during a specific time period",
+            "schema": {
+                "value": {
+                    "type": "number",
+                    "description": "The number of steps taken",
+                    "required": true
+                },
+                "date": {
+                    "type": "datetime",
+                    "description": "The specific date or time interval the step count corresponds to",
+                    "required": true
+                }
+            }
+        },
+        {
+            "metric_id": "water_intake",
+            "name": "water intake",
+            "description": "The amount of water consumed by an individual over a given period.",
+            "schema": {
+                "amount": {
+                    "type": "number",
+                    "description": "The volume of water consumed",
+                    "required": true
+                },
+                "unit": {
+                    "type": "string",
+                    "description": "The unit of measurement (e.g., milliliters, ounces, liters)",
+                    "required": true
+                },
+                "timestamp": {
+                    "type": "datetime",
+                    "description": "The exact date and time when the water was consumed",
+                    "required": true
+                }
+            }
+        },
+        {
+            "metric_id": "caffeine_consumption",
+            "name": "caffeine consumption",
+            "description": "The amount of caffeine ingested by a person over time",
+            "schema": {
+                "amount": {
+                    "type": "number",
+                    "description": "The quantity of caffeine consumed in milligrams",
+                    "required": true
+                },
+                "timestamp": {
+                    "type": "datetime",
+                    "description": "The exact date and time when the caffeine was consumed",
+                    "required": true
+                },
+                "source": {
+                    "type": "string",
+                    "description": "The type of beverage or product containing the caffeine (e.g., coffee, tea, energy drink)",
+                    "required": false
+                }
+            }
+        },
+        {
+            "metric_id": "spending",
+            "name": "spending",
+            "description": "Total monetary amount spent within a given time period",
+            "schema": {
+                "amount": {
+                    "type": "number",
+                    "description": "The total monetary value spent",
+                    "required": true
+                },
+                "currency": {
+                    "type": "string",
+                    "description": "The currency of the spending amount",
+                    "required": true
+                },
+                "time_interval": {
+                    "type": "string",
+                    "description": "The time period for the spending summary, such as the current month",
+                    "required": true
+                }
+            }
+        },
+        {
+            "metric_id": "mood",
+            "name": "mood",
+            "description": "An assessment of the user's emotional state or feeling.",
+            "schema": {
+                "mood_score": {
+                    "type": "number",
+                    "description": "Numerical representation or rating of the user's mood",
+                    "required": true
+                },
+                "mood_label": {
+                    "type": "string",
+                    "description": "Qualitative description or label of the mood (e.g., happy, sad, anxious)",
+                    "required": false
+                },
+                "timestamp": {
+                    "type": "datetime",
+                    "description": "The date and time when the mood was recorded",
+                    "required": true
+                }
+            }
+        },
+        {
+            "metric_id": "social_interactions",
+            "name": "social_interactions",
+            "description": "Frequency and duration of social interactions engaged in throughout the day",
+            "schema": {
+                "timestamp": {
+                    "type": "datetime",
+                    "description": "Time when the social interaction occurred",
+                    "required": true
+                },
+                "duration_minutes": {
+                    "type": "number",
+                    "description": "Duration of the social interaction in minutes",
+                    "required": false
+                },
+                "interaction_type": {
+                    "type": "string",
+                    "description": "Type or medium of social interaction (e.g., in-person, phone call, text)",
+                    "required": false
+                },
+                "adequate": {
+                    "type": "boolean",
+                    "description": "Whether the user felt the social interaction was sufficient for the day",
+                    "required": false
+                }
+            }
+        },
+        {
+            "metric_id": "social_interactions",
+            "name": "social interactions",
+            "description": "The frequency, duration, or count of social interactions engaged in by the user on a given day.",
+            "schema": {
+                "timestamp": {
+                    "type": "datetime",
+                    "description": "The date and time when the social interaction occurred",
+                    "required": true
+                },
+                "interaction_count": {
+                    "type": "number",
+                    "description": "The number of social interactions",
+                    "required": true
+                },
+                "duration_minutes": {
+                    "type": "number",
+                    "description": "The duration of the social interactions in minutes",
+                    "required": false
+                }
+            }
+        }
+    ]
+}

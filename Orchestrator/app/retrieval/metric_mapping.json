@@ -1,0 +1,22 @@
+[
+    {
+        "metric_id": "screen_time",
+        "name": "screen time"
+    },
+    {
+        "metric_id": "step_count",
+        "name": "step_count"
+    },
+    {
+        "metric_id": "water_intake",
+        "name": "water intake"
+    },
+    {
+        "metric_id": "caffeine_consumption",
+        "name": "caffeine consumption"
+    },
+    {
+        "metric_id": "spending",
+        "name": "spending"
+    }
+]

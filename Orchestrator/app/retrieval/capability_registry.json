@@ -1,0 +1,124 @@
+[
+  {
+    "task_id": "CREATE_EVENT",
+    "description": "The user wants to create, schedule, add, put, plan, book, or place a new event on their calendar. This includes creating a new meeting, appointment, activity, lunch, call, session, class, deadline, or any other future calendar entry. The user is introducing a new calendar event rather than changing or removing an event that already exists.",
+    "required_fields": [
+      "title",
+      "start_datetime"
+    ],
+    "server": "calendar"
+  },
+  {
+    "task_id": "UPDATE_EVENT",
+    "description": "The user wants to modify, update, change, move, reschedule, postpone, bring forward, or otherwise alter an existing calendar event. This includes changing the date, time, title, duration, location, participants, or other details of an event that is already scheduled. The user is not creating a new event or deleting an event; they want an existing calendar entry to be changed.",
+    "required_fields": [
+      "event_identifier",
+      "updates"
+    ],
+    "server": "calendar"
+  },
+  {
+    "task_id": "DELETE_EVENT",
+    "description": "The user wants to delete, remove, cancel, clear, or take an existing event off their calendar. This applies to meetings, appointments, activities, or other calendar entries that are already scheduled. The user wants the calendar event to stop existing rather than changing its details or creating a new event.",
+    "required_fields": [
+      "event_identifier"
+    ],
+    "server": "calendar"
+  },
+  {
+    "task_id": "CREATE_REMINDER",
+    "description": "The user wants the system to create a new reminder that notifies or prompts them to remember something at a specified time, date, schedule, or relevant moment. This includes requests such as reminding the user to perform an action, make a call, take something, complete a task, attend to an obligation, or remember an item. The request is specifically about creating a new reminder or notification prompt, not modifying or deleting an existing reminder.",
+    "required_fields": [
+      "title",
+      "reminder_time"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "UPDATE_REMINDER",
+    "description": "The user wants to modify or update a reminder that already exists. This includes changing when the reminder occurs, moving it to another date or time, changing its message or title, adjusting its schedule, or modifying other reminder details. The user is referring to an existing reminder and wants it changed rather than creating a completely new reminder or removing it.",
+    "required_fields": [
+      "reminder_identifier",
+      "updates"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "DELETE_REMINDER",
+    "description": "The user wants to delete, remove, cancel, disable, or stop an existing reminder so that it no longer prompts or notifies them. The request refers to a reminder that already exists and should be removed entirely. This is not a request to change the reminder's schedule or create a new reminder.",
+    "required_fields": [
+      "reminder_identifier"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "CREATE_TRACKER",
+    "description": "The user wants to begin tracking, monitoring, recording, observing, or collecting data about a life metric, behavior, habit, activity, measurement, or other measurable concept. This creates an active tracker for information such as screen time, water intake, caffeine intake, exercise, sleep, expenses, productivity, or another metric. The purpose is to start ongoing collection or monitoring of the metric rather than setting a numerical goal, asking for existing data, or stopping an existing tracker.",
+    "required_fields": [
+      "metric"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "STOP_TRACKER",
+    "description": "The user wants to stop, disable, deactivate, turn off, remove, or end ongoing tracking or monitoring for a metric that is currently being tracked. This means the user no longer wants the system to continue collecting or monitoring data for that specific metric, behavior, habit, activity, or measurable concept. The request is about ending an existing tracker rather than deleting historical data, creating a target, or creating a new tracker.",
+    "required_fields": [
+      "metric"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "CREATE_TARGET",
+    "description": "The user wants to create a new goal, target, limit, threshold, objective, minimum, maximum, or desired measurable outcome for a metric over a defined period or condition. This includes wanting to stay below a value, reach at least a value, achieve a specific amount, maintain a level, or complete a measurable objective daily, weekly, monthly, or over another period. The request establishes a new target and is different from modifying an existing target or simply starting to track the metric.",
+    "required_fields": [
+      "metric",
+      "target_value",
+      "period"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "UPDATE_TARGET",
+    "description": "The user wants to modify, revise, change, increase, decrease, adjust, or otherwise update a goal or target that already exists. This includes changing the target value, threshold, minimum, maximum, measurement period, frequency, or other conditions of an existing goal. The user is not creating a completely new target or deleting one; they want the current target configuration to be changed.",
+    "required_fields": [
+      "target_identifier",
+      "updates"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "DELETE_TARGET",
+    "description": "The user wants to delete, remove, cancel, clear, or stop using an existing goal or target. This means the target should no longer remain active or be evaluated by the system. The user is referring to a previously created goal, limit, threshold, or objective and wants it removed rather than updated or replaced.",
+    "required_fields": [
+      "target_identifier"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "GET_METRIC_VALUE",
+    "description": "The user wants to retrieve a specific recorded value, measurement, amount, count, duration, or other data point for a metric at a particular time, date, day, or clearly defined period. This includes asking what their value was, how much of something they did or consumed, how many occurrences happened, or the exact measurement recorded for a specified time. The goal is to retrieve data rather than obtain a broad summary, calculate trends, discover patterns, or perform deeper analysis.",
+    "required_fields": [
+      "metric",
+      "time_period"
+    ],
+    "server": "orchestrator"
+  },
+  {
+    "task_id": "GET_METRIC_SUMMARY",
+    "description": "The user wants a summary, overview, aggregation, total, average, minimum, maximum, comparison, or general report of a metric across a period of time. This includes summarizing performance over a day, week, month, or another interval and asking for overall statistics rather than one individual recorded value. The request is primarily for a descriptive or aggregated view of existing data, not for deeper reasoning about causes, patterns, relationships, or trends.",
+    "required_fields": [
+      "metric",
+      "time_period"
+    ],
+    "server": "analytics"
+  },
+  {
+    "task_id": "ANALYZE_METRIC",
+    "description": "The user wants the system to analyze metric data to discover trends, patterns, changes, anomalies, relationships, correlations, possible causes, or meaningful insights. This includes asking why a metric increased or decreased, whether there are recurring patterns, how one metric may relate to another, or what can be inferred from historical data. The request requires interpretation or analytical reasoning beyond simply retrieving one value or producing an aggregate summary.",
+    "required_fields": [
+      "metric",
+      "time_period"
+    ],
+    "server": "analytics"
+  }
+]
